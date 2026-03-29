@@ -164,13 +164,13 @@ Overall system:
 
 ```mermaid
 flowchart LR
-    Developer[Developer]
-    UI[React UI\nConnection Setup\nTool Explorer\nInvocation Forms\nTrace Viewer\nScenario Runner\nMCP Apps Preview]
-    Session[Node/TypeScript Execution Layer\nSession Manager\nTrace Recorder\nScenario Runner\nAssertion Engine]
-    Persist[Persistence\nSaved Profiles\nSaved Scenarios\nRun History]
-    Stdio[Local MCP Server\nstdio]
-    Http[Remote MCP Server\nHTTP]
-    AppUI[MCP App UI Resource]
+    Developer["Developer"]
+    UI["React UI<br/>Connection Setup<br/>Tool Explorer<br/>Invocation Forms<br/>Trace Viewer<br/>Scenario Runner<br/>MCP Apps Preview"]
+    Session["Node/TypeScript Execution Layer<br/>Session Manager<br/>Trace Recorder<br/>Scenario Runner<br/>Assertion Engine"]
+    Persist["Persistence<br/>Saved Profiles<br/>Saved Scenarios<br/>Run History"]
+    Stdio["Local MCP Server<br/>stdio"]
+    Http["Remote MCP Server<br/>HTTP"]
+    AppUI["MCP App UI Resource"]
 
     Developer --> UI
     UI --> Session
@@ -208,12 +208,12 @@ MCP Apps path:
 
 ```mermaid
 flowchart LR
-    ToolCall[Tool Call Result]
-    Meta[_meta.ui.resourceUri\nmimeType]
-    Preview[Sandboxed Preview]
-    Trace[Host-App Message Trace]
-    Host[Basic Host Context\nui/initialize]
-    Mocks[Capability Mocks]
+    ToolCall["Tool Call Result"]
+    Meta["_meta.ui.resourceUri<br/>mimeType"]
+    Preview["Sandboxed Preview"]
+    Trace["Host-App Message Trace"]
+    Host["Basic Host Context<br/>ui/initialize"]
+    Mocks["Capability Mocks"]
 
     ToolCall --> Meta
     Meta --> Preview
